@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Kshine Supply Chain: supply chain consultant and fractional operations partner for consumer brands. Book a free 20-min diagnostic call.">
+<title>Kshine Supply Chain</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--sea:light-dark(#bfe3ee,#12303c);--land:light-dark(#fbfbf2,#0d1c24);--ink:light-dark(#13242e,#e6eef0);--soft:light-dark(#4a5d68,#a8bcc4);--route:light-dark(#d6127e,#ff5cad);--brown:light-dark(#a8551b,#e39a62);--line:light-dark(#d8ddd2,#24404c);--card:light-dark(#ffffff,#132a35);--blue:light-dark(#1f6f8b,#5cc3e6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--land);color:var(--ink);font:17px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+nav .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+nav{padding-block:18px!important;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;font-size:18px;text-decoration:none}
+nav ul{display:flex;flex-wrap:wrap;gap:6px 20px;list-style:none;margin:0;padding:0;font-size:15px}
+nav ul a{text-decoration:none;color:var(--soft)}
+nav ul a:hover{color:var(--ink)}
+h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(34px,5vw,54px);max-width:16em}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:18px}
+h3{font-size:19px;margin-bottom:6px}
+.lede{font-size:clamp(17px,1.6vw,20px);color:var(--soft);max-width:38em;margin:16px 0 0}
+.hero .wrap{display:grid;gap:24px;grid-template-columns:minmax(0,1fr) auto;align-items:end}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:6px;background:var(--route);color:#fff;font-weight:800;text-decoration:none;white-space:nowrap}
+.cta:hover{filter:brightness(1.08)}
+.cta:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.map{background:var(--sea);padding-inline:0!important}
+.fig{position:relative;height:clamp(300px,28vw,360px);max-width:1240px;margin:0 auto}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font:600 14px Overpass,system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--sea);stroke-width:4px}
+.quote{max-width:1180px;margin:8px auto 0;padding-inline:max(5vw,16px);font-size:clamp(18px,2vw,22px);font-weight:600}
+.quote span{color:var(--soft);font-weight:400}
+.book{background:var(--sea)}
+.book .wrap{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));align-items:start}
+.slot{background:var(--card);border:2px dashed var(--route);border-radius:10px;padding:24px}
+.slot.live{border-style:solid}
+.slot small{display:block;color:var(--route);font-weight:800;font-size:14px;margin-bottom:8px}
+.steps{margin:0;padding:0;list-style:none}
+.steps li{padding:12px 0 12px 36px;border-top:1px solid color-mix(in srgb,var(--ink) 15%,transparent);position:relative}
+.steps li::before{content:"";position:absolute;left:6px;top:20px;width:12px;height:12px;border-radius:50%;border:3px solid var(--route)}
+.rule{border-top:1px solid var(--line)}
+.steps li{color:var(--soft)}
+@media(max-width:860px){.offers3{grid-template-columns:1fr}}
+.offers3{display:grid;gap:32px;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.8fr)}
+.offers3 .main{border-top:4px solid var(--route);padding-top:16px}
+.offers3 .main h3{font-size:24px;margin-bottom:8px}
+.offers3 .main p{margin:0;color:var(--soft)}
+.offers3 .main ul{margin:12px 0 0;padding-left:20px;font-size:16px}
+.offers3 .side{border-top:1px solid var(--soft);padding-top:16px;display:grid;gap:16px;align-content:start}
+.offers3 .tag{font-size:14px;font-weight:800;color:var(--soft)}
+.offers3 h4{font-size:17px;margin:0 0 4px;letter-spacing:-.01em}
+.offers3 .side p{margin:0;color:var(--soft);font-size:15px}
+@media(max-width:860px){.offers3{grid-template-columns:1fr}}
+.explore{max-width:1180px;margin:28px auto 0;padding-inline:max(5vw,16px)}
+.hint{margin:0 0 12px;font-size:15px;color:var(--soft)}
+.stopnav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.stopnav button{font:700 15px Overpass,system-ui,sans-serif;min-height:40px;padding:6px 16px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.stopnav button[aria-selected=true]{background:var(--ink);color:var(--land)}
+.stopnav button:focus-visible{outline:3px solid var(--route);outline-offset:2px}
+.stoppanel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;background:var(--card);border-radius:10px;overflow:hidden}
+.stoppanel>div{padding:20px 24px}
+.stoppanel>div+div{border-left:1px solid var(--line)}
+.stoppanel small{display:block;font-size:14px;font-weight:800;margin-bottom:6px;color:var(--soft)}
+.stoppanel .fix small{color:var(--route)}
+.stoppanel p{margin:0;font-size:18px;line-height:1.45}
+.story-lede{margin:12px 0 28px}
+.story{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.story li{position:relative;padding-top:34px}
+.story li::before{content:"";position:absolute;left:0;top:0;width:14px;height:14px;border-radius:50%;border:3px solid var(--route);background:var(--land);z-index:1}
+.story li::after{content:"";position:absolute;left:0;right:-28px;top:9px;height:2px;background:repeating-linear-gradient(90deg,var(--route) 0 8px,transparent 8px 14px)}
+.story li:last-child::after{display:none}
+.story li:last-child::before{background:var(--route)}
+.story b{font-size:20px;display:block;margin-bottom:6px}
+.story p{margin:0;color:var(--soft);font-size:16px}
+@media(max-width:860px){.story{grid-template-columns:1fr;gap:0}.story li{padding:0 0 22px 34px}.story li::after{left:8px;right:auto;top:18px;bottom:0;width:2px;height:auto;background:repeating-linear-gradient(180deg,var(--route) 0 8px,transparent 8px 14px)}.stoppanel{grid-template-columns:1fr}.stoppanel>div+div{border-left:0;border-top:1px solid var(--line)}}
+.note{font-size:14px;color:var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;font-size:15px;color:var(--soft)}
+@media(max-width:619px){.fig{height:540px}}
+@media(max-width:600px){.hero .wrap{grid-template-columns:1fr}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+
+<nav class="band"><div class="wrap">
+  <a class="brand" href="#top">Kshine Supply Chain</a>
+  <ul><li><a href="#flow">The flow</a></li><li><a href="#case">A real case</a></li><li><a href="#work">How we work</a></li><li><a href="#book">Contact</a></li></ul>
+</div></nav>
+
+<header class="band hero" id="top"><div class="wrap">
+  <div>
+    <h1>Supply chain consultant and fractional operations partner</h1>
+    <p class="lede">I help consumer brands fix inventory, planning and supplier delivery, end to end. Deep China and Asia supplier know-how is my edge. Experience across a global consumer goods company, a major US retailer and a large e-commerce marketplace.</p>
+  </div>
+  <div class="actions"><a class="cta book-link" href="#book">Book a free 20-min call</a></div>
+</div></header>
+
+<section class="band map" id="flow" aria-label="Supply chain route map">
+  <div class="fig" id="fig"><svg id="svg" role="img" aria-label="A route from suppliers in Asia, through freight, warehouses and sales channels, to customers. The stockout shows up at the customer, but the root cause often sits upstream at suppliers or the warehouse."></svg></div>
+  <p class="quote">I connect the boxes. <span>The root cause can sit anywhere in the flow, not only where the symptom appears.</span></p>
+  <div class="explore">
+    <p class="hint">Tap a stop to see what breaks there, and what I fix.</p>
+    <div class="stopnav" id="stopnav" role="tablist"></div>
+    <div class="stoppanel" id="stoppanel" role="tabpanel" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="band" id="case"><div class="wrap">
+  <h2>Months before Black Friday, a key supplier said no</h2>
+  <p class="lede story-lede">A real case from a major US retailer.</p>
+  <ol class="story">
+    <li><b>The symptom</b><p>On the ship date, a trusted supplier said the order would not ship. The peak promotion was at risk.</p></li>
+    <li><b>The real cause</b><p>Not the power cuts they blamed. A new second factory started late and ran below capacity.</p></li>
+    <li><b>What we did</b><p>Mapped the impact by product, re-split the orders, flew only the most urgent items.</p></li>
+    <li><b>The result</b><p>The promotion ran as planned, and new checks now catch delays during production.</p></li>
+  </ol>
+</div></section>
+
+<section class="band rule" id="work"><div class="wrap">
+  <h2>How we work</h2>
+  <div class="offers3">
+    <div class="main"><h3>Consulting</h3><p>One problem, fixed and handed over.</p>
+      <ul><li>Inventory and replenishment</li><li>Supplier delivery</li><li>S&amp;OP</li></ul></div>
+    <div class="main"><h3>Fractional operations</h3><p>Your part-time head of supply chain.</p>
+      <ul><li>Planning and suppliers</li><li>Fulfillment</li><li>Team routines</li></ul></div>
+    <div class="side"><span class="tag">Add-ons</span>
+      <div><h4>Team training</h4><p>S&amp;OP / IBP.</p></div>
+      <div><h4>Dashboards and tools</h4><p>KPI dashboards and AI-assisted tools.</p></div></div>
+  </div>
+</div></section>
+
+<section class="band book" id="book"><div class="wrap">
+  <div>
+    <h2>Book a 20-min Supply Chain Diagnostic Call</h2>
+    <p>Free, on Google Meet. You pick a time in your own time zone.</p>
+    <ol class="steps">
+      <li>Tell me your company, what you sell and where.</li>
+      <li>Describe the biggest supply chain problem you have now.</li>
+      <li>On the call, we trace where the root cause sits and what to fix first.</li>
+    </ol>
+  </div>
+  <div class="slot" id="slot">
+    <small>Placeholder: booking link not set up yet</small>
+    <h3>Pick a time that suits you</h3>
+    <div class="actions"><a class="cta book-link" id="calBtn" href="#book">Open the booking calendar</a><a class="cta ghost" id="liBtn" href="#book">Message me on LinkedIn</a></div>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <span>Kshine Supply Chain · Supply chain consultant and fractional operations partner</span>
+  <span>Working with brands in Europe, Australia and beyond</span>
+</div></footer>
+
+<script>
+{
+/* PLUG IN HERE: Google Calendar booking page link and LinkedIn profile URL */
+const CAL_LINK = "";      // Google Calendar appointment schedule link, e.g. "https://calendar.app.google/..."
+const LINKEDIN = "https://www.linkedin.com/in/zephyr-k-a5628813b/";
+
+if (CAL_LINK) {
+  document.querySelectorAll('.book-link').forEach(a => { if (a.id === 'calBtn') a.href = CAL_LINK; });
+  document.getElementById('calBtn').target = '_blank';
+  const slot = document.getElementById('slot'); slot.classList.add('live'); slot.querySelector('small').remove();
+}
+if (!CAL_LINK) {
+  document.getElementById('calBtn').hidden = true;
+  const sl = document.getElementById('slot'); sl.querySelector('small').hidden = true; sl.classList.add('live');
+  sl.querySelector('h3').textContent = 'Online booking opens soon';
+  const n = document.createElement('p'); n.className = 'note'; n.textContent = 'Until then, send me a message on LinkedIn and we will find a time.'; sl.querySelector('h3').after(n);
+}
+if (LINKEDIN) { const l = document.getElementById('liBtn'); l.href = LINKEDIN; l.target = '_blank'; }
+
+const s = document.getElementById('svg');
+const stops = [
+  {t:'Suppliers', d:'China and Asia', cause:true, w:'Orders ship late, and you hear about it on the ship date.', f:'Capacity, lead times and milestones tracked, so delays show up during production.'},
+  {t:'Freight', d:'Port and shipping', w:'Rushed air freight, split shipments, and a landed cost nobody is sure of.', f:'Shipping plans that follow the sales plan, and a landed cost you can trust.'},
+  {t:'Warehouse', d:'3PL and DCs', cause:true, w:'Full of slow movers while the best-seller is gone. 3PL bills keep rising.', f:'Stock targets per product, replenishment rules, slow stock cleared, 3PL costs checked.'},
+  {t:'Channels', d:'Amazon, Shopify, retail, B2B', w:'Every channel pulls on the same stock, and each has its own rules.', f:'Allocation rules and a clear fulfillment process for each channel.'},
+  {t:'Customers', d:'Shoppers and stores', symptom:true, w:'Stockouts and late deliveries. This is where you feel it.', f:'The fix usually sits upstream. I trace it back and fix it there.'}
+];
+let sel = 0;
+const nav = document.getElementById('stopnav'), panel = document.getElementById('stoppanel');
+nav.innerHTML = stops.map((st, i) => `<button role="tab" data-i="${i}">${st.t}</button>`).join('');
+const pick = i => {
+  sel = i;
+  nav.querySelectorAll('button').forEach((b, k) => b.setAttribute('aria-selected', k === i));
+  panel.innerHTML = `<div><small>What goes wrong at ${stops[i].t.toLowerCase()}</small><p>${stops[i].w}</p></div><div class="fix"><small>What I fix</small><p>${stops[i].f}</p></div>`;
+  draw();
+};
+nav.addEventListener('click', e => { const b = e.target.closest('button'); if (b) pick(+b.dataset.i); });
+nav.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const n = (sel + (e.key === 'ArrowRight' ? 1 : stops.length - 1)) % stops.length; pick(n); nav.children[n].focus(); } });
+s.addEventListener('click', e => { const g = e.target.closest('[data-i]'); if (g) pick(+g.dataset.i); });
+const draw = () => {
+  const W = s.clientWidth, H = s.clientHeight, v = W < 620;
+  const pad = v ? 70 : 110;
+  const pts = stops.map((p, i) => {
+    const f = i / (stops.length - 1);
+    return v ? {x: W * 0.28, y: 50 + f * (H - 100)} : {x: pad + f * (W - 2 * pad), y: H * 0.55 + (i % 2 ? -40 : 30)};
+  });
+  // contour rings for texture
+  let c = '';
+  [[0.18, 0.3], [0.82, 0.75], [0.5, 0.15]].forEach(([fx, fy], k) => {
+    for (let r = 1; r <= 4; r++) c += `<ellipse cx="${W*fx}" cy="${H*fy}" rx="${r*48+k*10}" ry="${r*26}" fill="none" stroke="var(--brown)" stroke-opacity=".22" stroke-width="1"/>`;
+  });
+  let path = `M${pts[0].x},${pts[0].y}`;
+  for (let i = 1; i < pts.length; i++) {
+    const a = pts[i-1], b = pts[i];
+    path += v ? ` C${a.x+60},${(a.y+b.y)/2} ${b.x-60},${(a.y+b.y)/2} ${b.x},${b.y}` : ` C${(a.x+b.x)/2},${a.y} ${(a.x+b.x)/2},${b.y} ${b.x},${b.y}`;
+  }
+  const nodes = pts.map((p, i) => {
+    const st = stops[i];
+    const up = i % 2 && !st.symptom;
+    const lx = v ? p.x + 28 : p.x, ly = v ? p.y - 4 : p.y + (up ? -34 : 44);
+    const anchor = v ? 'start' : 'middle';
+    let extra = '';
+    if (st.cause) extra += `<circle cx="${p.x}" cy="${p.y}" r="26" fill="none" stroke="var(--route)" stroke-width="2.5" stroke-dasharray="5 4"/>`;
+    if (st.symptom && !v) extra += `<path d="M${p.x},${p.y-14} v-46 l26,9 -26,9" fill="var(--route)" stroke="var(--ink)" stroke-width="2"/>`;
+    const on = i === sel;
+    return extra + `<g data-i="${i}" style="cursor:pointer"><circle cx="${p.x}" cy="${p.y}" r="30" fill="transparent"/><circle cx="${p.x}" cy="${p.y}" r="${on ? 15 : 12}" fill="${on ? 'var(--route)' : 'var(--land)'}" stroke="var(--ink)" stroke-width="3"/></g>
+      <text x="${lx}" y="${ly}" text-anchor="${anchor}" style="font-weight:800;font-size:16px">${st.t}</text>
+      <text x="${lx}" y="${ly+19}" text-anchor="${anchor}" style="fill:var(--soft)">${st.d}</text>`;
+  }).join('');
+  const sp = pts[pts.length-1];
+  let notes = v
+    ? `<text x="${sp.x+28}" y="${sp.y+40}" style="fill:var(--route);font-weight:800">Symptom shows here: stockout</text>`
+    : `<text x="${sp.x+60}" y="${sp.y+86}" text-anchor="end" style="fill:var(--route);font-weight:800">Symptom shows here: stockout</text>`;
+  pts.forEach((p, i) => { if (!stops[i].cause) return;
+    notes += v ? `<text x="${p.x+28}" y="${p.y+40}" style="fill:var(--route);font-weight:800">Root cause often sits here</text>`
+               : `<text x="${p.x}" y="${p.y-40}" text-anchor="middle" style="fill:var(--route);font-weight:800">Root cause often sits here</text>`; });
+  s.innerHTML = c + `<path d="${path}" fill="none" stroke="var(--ink)" stroke-opacity=".15" stroke-width="14" stroke-linecap="round"/>
+    <path d="${path}" fill="none" stroke="var(--route)" stroke-width="4" stroke-dasharray="12 8" stroke-linecap="round"/>` + nodes + notes;
+};
+const ro = new ResizeObserver(draw); ro.observe(s);
+pick(0);
+}
+</script>
+
+</body>
+</html>
